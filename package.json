@@ -7,7 +7,7 @@
     "dev": "vite",
     "build": "vite build",
     "build:pages": "vite build --outDir docs",
-    "lint": "oxlint",
+    "lint": "oxlint src",
     "preview": "vite preview"
   },
   "dependencies": {
